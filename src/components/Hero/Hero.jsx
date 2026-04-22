@@ -5,9 +5,12 @@ export default function Hero() {
   return (
     <div className={styles.hero}>
       <div className={styles.heroBg}>
-        <img
-          src="/assets/hero-bg.png"
-          alt="Airport Runway"
+        <video
+          src="/assets/Homepage-Video.mp4"
+          autoPlay
+          muted
+          loop
+          playsInline
           className={styles.heroBgImg}
         />
         <div className={styles.heroBgOverlay}></div>
