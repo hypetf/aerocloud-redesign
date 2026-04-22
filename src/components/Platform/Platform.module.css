@@ -1,0 +1,117 @@
+.platformGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2px;
+  background: var(--pale);
+  border: 2px solid var(--pale);
+}
+
+.platformCard {
+  background: var(--white);
+  padding: 52px 44px;
+  position: relative;
+  overflow: hidden;
+  transition: background 0.3s;
+}
+
+.platformCard:hover {
+  background: #fafaf8;
+}
+
+.platformCardIcon {
+  width: 48px;
+  height: 48px;
+  background: var(--accent-light);
+  border-radius: var(--radius);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 28px;
+}
+
+.platformCardIcon svg {
+  width: 22px;
+  height: 22px;
+  color: var(--accent);
+}
+
+.platformCard h3 {
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 12px;
+  letter-spacing: -0.02em;
+}
+
+.platformCard p {
+  font-size: 14.5px;
+  color: var(--ink-60);
+  line-height: 1.7;
+  margin-bottom: 28px;
+}
+
+.platformCardLink {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--accent);
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  border-bottom: 1px solid var(--accent-light);
+  padding-bottom: 2px;
+  transition: gap 0.2s;
+}
+
+.platformCardLink:hover {
+  gap: 10px;
+}
+
+.platformCardNum {
+  position: absolute;
+  top: 28px;
+  right: 28px;
+  font-family: "Syne", sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--ink-10);
+  letter-spacing: 0.1em;
+}
+
+@media (max-width: 900px) {
+  .platformGrid {
+    grid-template-columns: 1fr;
+  }
+  .platformCard {
+    padding: 40px 32px;
+  }
+}
+
+@media (max-width: 480px) {
+  .platformCard {
+    padding: 32px 24px;
+  }
+  .platformCardNum {
+    top: 20px;
+    right: 20px;
+  }
+}
+
+.gridMargin {
+  margin-top: 52px;
+}
+.featureCard {
+  background: var(--accent-light);
+}
+.featureCardNum {
+  color: rgba(0, 87, 255, 0.15) !important;
+}
+.featureCardIcon {
+  background: var(--accent) !important;
+}
+.featureCardText {
+  color: rgba(0, 87, 255, 0.7);
+}
+.featureCardLink {
+  border-color: rgba(0, 87, 255, 0.2) !important;
+  color: var(--accent) !important;
+}

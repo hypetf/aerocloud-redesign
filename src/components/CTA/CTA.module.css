@@ -1,0 +1,132 @@
+.ctaSection {
+  background: var(--ink);
+  padding: 0;
+  margin: 0;
+}
+
+.ctaInner {
+  max-width: 1280px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  min-height: 480px;
+}
+
+.ctaLeft {
+  padding: 80px 64px;
+  border-right: 1px solid rgba(255, 255, 255, 0.08);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.ctaRight {
+  padding: 80px 64px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+}
+
+.ctaRightLabel {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: rgba(255, 255, 255, 0.35);
+  margin-bottom: 32px;
+}
+
+.ctaActions {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.ctaActions .btn {
+  font-size: 14px;
+  padding: 14px 28px;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.btnWhite {
+  background: white;
+  color: var(--ink);
+  font-size: 14px;
+  padding: 14px 28px;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.btnWhite:hover {
+  background: #f5f5f5;
+}
+
+.btnGhostWhite {
+  background: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.15) !important;
+  color: rgba(255, 255, 255, 0.65) !important;
+  font-size: 14px;
+  padding: 14px 28px;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.btnGhostWhite:hover {
+  background: rgba(255, 255, 255, 0.06) !important;
+  color: white !important;
+}
+
+@media (max-width: 900px) {
+  .ctaInner {
+    grid-template-columns: 1fr;
+  }
+  .ctaLeft {
+    padding: 64px 24px;
+    border-right: none;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  }
+  .ctaRight {
+    padding: 64px 24px;
+  }
+}
+
+.titleLight {
+  color: white !important;
+}
+.titleConstrain {
+  max-width: 400px;
+}
+.subtextLight {
+  color: rgba(255, 255, 255, 0.45);
+  margin-top: 16px;
+}
+.buttonGroup {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 40px;
+}
+.btnLarge {
+  font-size: 14px !important;
+  padding: 13px 28px !important;
+}
+.btnGhostLarge {
+  background: rgba(255, 255, 255, 0.1);
+  color: white !important;
+  border: 1px solid rgba(255, 255, 255, 0.2) !important;
+  font-size: 14px !important;
+  padding: 13px 28px !important;
+  backdrop-filter: blur(8px);
+}
+
+.btnLightOutline {
+  background: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.15) !important;
+  color: rgba(255, 255, 255, 0.6) !important;
+  font-size: 14px !important;
+  padding: 13px 28px !important;
+}
+.btnLightOutline:hover {
+  background: rgba(255, 255, 255, 0.06);
+  color: white !important;
+}

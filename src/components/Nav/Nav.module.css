@@ -1,0 +1,166 @@
+.nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  padding: 0 48px;
+  height: 68px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: rgba(255, 255, 255, 0.82);
+  backdrop-filter: blur(12px) saturate(1.4);
+  -webkit-backdrop-filter: blur(12px) saturate(1.4);
+  border-bottom: var(--border);
+  transition: all 0.3s ease;
+}
+
+.navLogoContainer {
+  height: 28px;
+  display: flex;
+  align-items: center;
+}
+
+.navLogoContainer img {
+  height: 100%;
+  width: auto;
+}
+
+.navLinks {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  list-style: none;
+}
+
+.navLinks > li:not([class]) a {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--ink-60);
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.navLinks > li:not([class]) a:hover {
+  color: var(--ink);
+}
+
+.navCta {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.mobileActions {
+  display: none;
+}
+
+.hamburger {
+  display: none;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  flex-direction: column;
+  gap: 5px;
+  padding: 10px;
+}
+
+.hamburger span {
+  display: block;
+  width: 22px;
+  height: 1.5px;
+  background: var(--ink);
+  transition: 0.3s;
+}
+
+@media (max-width: 960px) {
+  .nav {
+    padding: 0 24px;
+    justify-content: center;
+  }
+
+  .navLogoContainer {
+    height: 32px;
+  }
+
+  .navLinks {
+    position: fixed;
+    top: 64px;
+    left: 0;
+    width: 100%;
+    height: calc(100vh - 64px);
+    background-color: #ffffff !important;
+    flex-direction: column;
+    padding: 60px 24px;
+    gap: 32px;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-20px);
+    transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+    z-index: 10000;
+    text-align: center;
+    border-top: 1px solid var(--ink-10);
+  }
+
+  .navLinks.navActive {
+    opacity: 1 !important;
+    visibility: visible !important;
+    transform: translateY(0) !important;
+  }
+
+  .navLinks > li:not([class]) a {
+    font-size: 24px;
+    font-weight: 700;
+    color: var(--ink);
+  }
+
+  .navCta {
+    display: none;
+  }
+
+  .mobileActions {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    width: 100%;
+    max-width: 320px;
+    margin: auto auto 0;
+  }
+
+  .mobileActions a {
+    font-size: 14px;
+    padding: 16px;
+    width: 100%;
+    justify-content: center;
+  }
+
+  .hamburger {
+    display: flex;
+    position: absolute;
+    right: 14px;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 1001;
+  }
+
+  .hamburgerActive span:nth-child(1) {
+    transform: translateY(3.25px) rotate(45deg);
+  }
+
+  .hamburgerActive span:nth-child(2) {
+    transform: translateY(-3.25px) rotate(-45deg);
+  }
+}
+
+@media (max-width: 480px) {
+  .nav {
+    height: 64px;
+  }
+  .navLinks {
+    top: 64px;
+  }
+  .navLogoContainer {
+    height: 28px;
+  }
+}

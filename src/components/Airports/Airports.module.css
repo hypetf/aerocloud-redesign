@@ -1,0 +1,86 @@
+.airportsGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2px;
+  margin-top: 48px;
+  background: var(--pale);
+}
+
+.airportCard {
+  background: var(--white);
+  padding: 36px 32px;
+  cursor: pointer;
+  transition: all 0.2s;
+  position: relative;
+}
+
+.airportCard:hover {
+  background: #fafaf8;
+}
+
+.airportCode {
+  font-family: "Syne", sans-serif;
+  font-size: 36px;
+  font-weight: 800;
+  color: var(--ink-10);
+  letter-spacing: -0.02em;
+  margin-bottom: 4px;
+}
+
+.airportName {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--ink);
+  margin-bottom: 14px;
+}
+
+.airportStat {
+  font-family: "Syne", sans-serif;
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--ink);
+  letter-spacing: -0.03em;
+}
+
+.airportStatLabel {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--ink-30);
+  margin-top: 4px;
+  font-weight: 500;
+}
+
+.airportTag {
+  position: absolute;
+  top: 28px;
+  right: 28px;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  padding: 5px 10px;
+  background: var(--accent-light);
+  color: var(--accent);
+  border-radius: var(--radius);
+}
+
+@media (max-width: 900px) {
+  .airportsGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.airportStrip {
+  padding: 40px 0;
+  border-top: 1px solid rgba(0, 0, 0, 0.05);
+  border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.airportHeader {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 24px;
+}
